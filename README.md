@@ -21,9 +21,9 @@
 12. **Конец**
 
 ### Блок-схема
-![Блок-схема алгоритма](lab_2_schema.png) 
+![Блок-схема алгоритма](domashnaya-13.png) 
 
- [Вставьте ссылку на изображение вашей блок-схемы, созданной в draw.io^](# "как lab_2_schema.png")
+ [https://github.com/uliases00/domashnaya-13/blob/master/domashnaya-13.png]
 
 
 ## 2. Реализация программы
